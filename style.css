@@ -1,0 +1,45 @@
+/* Identitas & Tema Toko Ayudia */
+:root {
+    --primary-toko: #1d4ed8;
+    --primary-dark: #1e3a8a;
+    --bg-toko: #f4f6fb;
+}
+
+body {
+    background-color: var(--bg-toko);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.brand-title {
+    font-weight: 700;
+    color: var(--primary-dark);
+}
+
+.brand-subtitle {
+    font-size: 0.875rem;
+    color: #64748b;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+.table td,
+.table th {
+    vertical-align: middle;
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background-color: #ffffff;
+    }
+}

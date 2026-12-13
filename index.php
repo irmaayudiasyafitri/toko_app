@@ -37,17 +37,19 @@ if (isset($_GET['edit'])) {
 $filter_kat = isset($_GET['kategori']) ? (int) $_GET['kategori'] : 0;
 $cari = isset($_GET['cari']) ? mysqli_real_escape_string($conn, $_GET['cari']) : '';
 ?>
-<!DOCTYPE html>
-<html lang="id">
 <head>
     <meta charset="UTF-8">
-    <title>Daftar Produk - db_toko</title>
+    <title>Daftar Produk - Toko Ayudia</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-light">
+<body>
 <div class="container py-4">
-    <div class="d-flex justify-content-between align-items-center mb-4">
-        <h3 class="m-0">Aplikasi Toko (<code>db_toko</code>)</h3>
+    <div class="d-flex justify-content-between align-items-center mb-4 no-print">
+        <div>
+            <h3 class="m-0 brand-title">Toko Ayudia</h3>
+            <div class="brand-subtitle">Sistem Manajemen Produk & Kategori</div>
+        </div>
         <div>
             <a href="index.php" class="btn btn-primary">Produk</a>
             <a href="kategori.php" class="btn btn-outline-primary">Kategori</a>
