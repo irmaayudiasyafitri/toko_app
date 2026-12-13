@@ -1,38 +1,104 @@
-/* Identitas & Tema Toko Ayudia */
+/* Tema Warna Lengkap Toko Ayudia */
 :root {
-    --primary-toko: #1d4ed8;
-    --primary-dark: #1e3a8a;
-    --bg-toko: #f4f6fb;
+    --primary-toko: #8e246c;       /* Ungu Magenta Utama */
+    --primary-dark: #63164a;       /* Ungu Gelap */
+    --primary-soft: #fdf2f8;       /* Latar Belakang Lembut */
+    --accent-teal: #0d9488;        /* Hijau Toska untuk Simpan & Aktif */
+    --accent-amber: #d97706;       /* Oranye Emas untuk Edit */
+    --accent-rose: #be123c;        /* Merah Rose untuk Hapus */
 }
 
 body {
-    background-color: var(--bg-toko);
+    background-color: var(--primary-soft);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .brand-title {
     font-weight: 700;
-    color: var(--primary-dark);
+    color: var(--primary-toko);
 }
 
 .brand-subtitle {
     font-size: 0.875rem;
-    color: #64748b;
+    color: #9d4edd;
 }
 
 .card {
-    border: none;
+    border: 1px solid #f3d0e6;
     border-radius: 12px;
     overflow: hidden;
 }
 
-.card-header {
+/* Mengubah warna header card (biru & gelap) menjadi tema ungu */
+.card-header.bg-primary,
+.card-header.bg-dark {
+    background-color: var(--primary-toko) !important;
+    color: #ffffff !important;
+    font-weight: 600;
+}
+
+/* Tombol Utama & Navigasi */
+.btn-primary {
+    background-color: var(--primary-toko) !important;
+    border-color: var(--primary-toko) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+}
+
+.btn-outline-primary {
+    color: var(--primary-toko) !important;
+    border-color: var(--primary-toko) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-toko) !important;
+    color: #ffffff !important;
+}
+
+/* Tombol Filter */
+.btn-dark {
+    background-color: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+}
+
+/* Tombol Simpan & Badge Aktif */
+.btn-success,
+.badge.bg-success {
+    background-color: var(--accent-teal) !important;
+    border-color: var(--accent-teal) !important;
+}
+
+/* Tombol Edit */
+.btn-warning {
+    background-color: var(--accent-amber) !important;
+    border-color: var(--accent-amber) !important;
+    color: #ffffff !important;
+}
+
+/* Tombol Hapus */
+.btn-danger {
+    background-color: var(--accent-rose) !important;
+    border-color: var(--accent-rose) !important;
+}
+
+/* Kode SKU & Tabel */
+code {
+    color: var(--primary-toko);
     font-weight: 600;
 }
 
 .table td,
 .table th {
     vertical-align: middle;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-toko);
+    box-shadow: 0 0 0 0.2rem rgba(142, 36, 108, 0.2);
 }
 
 @media print {
