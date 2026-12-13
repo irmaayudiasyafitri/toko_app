@@ -1,0 +1,33 @@
+CREATE DATABASE IF NOT EXISTS db_toko;
+USE db_toko;
+
+-- Tabel Induk: Kategori Produk
+CREATE TABLE kategori_produk (
+    id_kategori INT AUTO_INCREMENT PRIMARY KEY,
+    nama_kategori VARCHAR(60) NOT NULL,
+    deskripsi VARCHAR(255)
+);
+
+-- Tabel Anak: Produk (Berelasi ke Kategori Produk)
+CREATE TABLE produk (
+    id_produk INT AUTO_INCREMENT PRIMARY KEY,
+    sku VARCHAR(25) NOT NULL UNIQUE,
+    nama_produk VARCHAR(120) NOT NULL,
+    id_kategori INT NOT NULL,
+    stok INT NOT NULL DEFAULT 0,
+    harga_jual DECIMAL(12,2) NOT NULL,
+    status_aktif ENUM('aktif', 'nonaktif') NOT NULL DEFAULT 'aktif',
+    CONSTRAINT fk_produk_kategori FOREIGN KEY (id_kategori)
+        REFERENCES kategori_produk(id_kategori)
+        ON UPDATE CASCADE
+        ON DELETE RESTRICT
+);
+
+-- Data Awal untuk Uji Coba
+INSERT INTO kategori_produk (nama_kategori, deskripsi) VALUES
+('Minuman', 'Aneka minuman kemasan dan dingin'),
+('Makanan Ringan', 'Snack, biskuit, dan camilan harian');
+
+INSERT INTO produk (sku, nama_produk, id_kategori, stok, harga_jual, status_aktif) VALUES
+('TKO-001', 'Air Mineral Botol 600ml', 1, 48, 3500.00, 'aktif'),
+('TKO-002', 'Biskuit Cokelat Kaleng', 2, 15, 24000.00, 'aktif');
