@@ -34,19 +34,19 @@ if (isset($_GET['edit'])) {
 <div class="container py-4">
     <div class="d-flex justify-content-between align-items-center mb-4 no-print">
         <div>
-            <h3 class="m-0 brand-title">Toko Ayudia</h3>
-            <div class="brand-subtitle">Sistem Manajemen Produk & Kategori</div>
+            <h3 class=" m-0 judul-toko">Toko Ayudia</h3>
+            <div class="subjudul-toko">Sistem Manajemen Produk & Kategori</div>
         </div>
         <div>
-            <a href="index.php" class="btn btn-outline-primary">Produk</a>
-            <a href="kategori.php" class="btn btn-primary">Kategori</a>
+            <a href="index.php" class="btn btn-toko-outline">Produk</a>
+            <a href="kategori.php" class="btn btn-toko">Kategori</a>
         </div>
     </div>
 
     <div class="row g-4">
         <div class="col-md-4">
             <div class="card shadow-sm">
-                <div class="card-header bg-dark text-white">Form Kategori</div>
+                <div class="card-header">Form Kategori</div>
                 <div class="card-body">
                     <form method="POST">
                         <input type="hidden" name="id_kategori" value="<?= htmlspecialchars($edit['id_kategori']) ?>">
@@ -69,7 +69,7 @@ if (isset($_GET['edit'])) {
 
         <div class="col-md-8">
             <div class="card shadow-sm">
-                <div class="card-header bg-dark text-white">Daftar Kategori</div>
+                <div class="card-header ">Daftar Kategori</div>
                 <div class="card-body">
                     <table class="table table-bordered table-striped">
                         <thead>
@@ -91,8 +91,8 @@ if (isset($_GET['edit'])) {
                                 <td><?= htmlspecialchars($r['nama_kategori']) ?></td>
                                 <td><?= htmlspecialchars($r['deskripsi']) ?></td>
                                 <td>
-                                    <a href="kategori.php?edit=<?= $r['id_kategori'] ?>" class="btn btn-warning btn-sm">Edit</a>
-                                    <a href="hapus.php?target=kategori&id=<?= $r['id_kategori'] ?>" class="btn btn-danger btn-sm" onclick="return confirm('Hapus kategori ini?')">Hapus</a>
+                                    <a href="kategori.php?edit=<?= $r['id_kategori'] ?>" class="btn btn-sm btn-edit">Edit</a>
+                                    <a href="hapus.php?target=kategori&id=<?= $r['id_kategori'] ?>" class="btn btn-sm btn-hapus" onclick="return confirm('Hapus kategori ini?')">Hapus</a>
                                 </td>
                             </tr>
                         <?php endwhile; ?>

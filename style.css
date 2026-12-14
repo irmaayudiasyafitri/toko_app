@@ -1,111 +1,100 @@
-/* Tema Warna Lengkap Toko Ayudia */
-:root {
-    --primary-toko: #8e246c;       /* Ungu Magenta Utama */
-    --primary-dark: #63164a;       /* Ungu Gelap */
-    --primary-soft: #fdf2f8;       /* Latar Belakang Lembut */
-    --accent-teal: #0d9488;        /* Hijau Toska untuk Simpan & Aktif */
-    --accent-amber: #d97706;       /* Oranye Emas untuk Edit */
-    --accent-rose: #be123c;        /* Merah Rose untuk Hapus */
-}
-
 body {
-    background-color: var(--primary-soft);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #faf5fa;
+    color: #2b262d;
+    font-family: 'Segoe UI', Arial, sans-serif;
 }
 
-.brand-title {
+.judul-toko {
+    color: #8e246c;
     font-weight: 700;
-    color: var(--primary-toko);
 }
 
-.brand-subtitle {
-    font-size: 0.875rem;
+.subjudul-toko {
     color: #9d4edd;
+    font-size: 0.9rem;
 }
 
 .card {
-    border: 1px solid #f3d0e6;
-    border-radius: 12px;
-    overflow: hidden;
+    border: 1px solid #f0d8e8;
+    border-radius: 10px;
 }
 
-/* Mengubah warna header card (biru & gelap) menjadi tema ungu */
-.card-header.bg-primary,
-.card-header.bg-dark {
-    background-color: var(--primary-toko) !important;
-    color: #ffffff !important;
+.card .card-header {
+    background-color: #8e246c;
+    color: #fff;
     font-weight: 600;
 }
 
-/* Tombol Utama & Navigasi */
-.btn-primary {
-    background-color: var(--primary-toko) !important;
-    border-color: var(--primary-toko) !important;
+.btn-toko {
+    background-color: #8e246c;
+    border-color: #8e246c;
+    color: #fff;
 }
 
-.btn-primary:hover {
-    background-color: var(--primary-dark) !important;
-    border-color: var(--primary-dark) !important;
+.btn-toko:hover {
+    background-color: #6b1750;
+    border-color: #6b1750;
+    color: #fff;
 }
 
-.btn-outline-primary {
-    color: var(--primary-toko) !important;
-    border-color: var(--primary-toko) !important;
+.btn-toko-outline {
+    border-color: #8e246c;
+    color: #8e246c;
+    background-color: transparent;
 }
 
-.btn-outline-primary:hover {
-    background-color: var(--primary-toko) !important;
-    color: #ffffff !important;
+.btn-toko-outline:hover {
+    background-color: #8e246c;
+    color: #fff;
 }
 
-/* Tombol Filter */
-.btn-dark {
-    background-color: var(--primary-dark) !important;
-    border-color: var(--primary-dark) !important;
+.btn-simpan {
+    background-color: #0d9488;
+    border-color: #0d9488;
+    color: #fff;
 }
 
-/* Tombol Simpan & Badge Aktif */
-.btn-success,
-.badge.bg-success {
-    background-color: var(--accent-teal) !important;
-    border-color: var(--accent-teal) !important;
+.btn-simpan:hover {
+    background-color: #0f766e;
+    border-color: #0f766e;
+    color: #fff;
 }
 
-/* Tombol Edit */
-.btn-warning {
-    background-color: var(--accent-amber) !important;
-    border-color: var(--accent-amber) !important;
-    color: #ffffff !important;
-}
-
-/* Tombol Hapus */
-.btn-danger {
-    background-color: var(--accent-rose) !important;
-    border-color: var(--accent-rose) !important;
-}
-
-/* Kode SKU & Tabel */
-code {
-    color: var(--primary-toko);
-    font-weight: 600;
-}
-
-.table td,
-.table th {
+.table th,
+.table td {
     vertical-align: middle;
-}
-
-.form-control:focus,
-.form-select:focus {
-    border-color: var(--primary-toko);
-    box-shadow: 0 0 0 0.2rem rgba(142, 36, 108, 0.2);
 }
 
 @media print {
     .no-print {
-        display: none !important;
+        display: none;
     }
+
     body {
-        background-color: #ffffff;
+        background-color: #fff;
     }
+}
+
+.btn-edit {
+    background-color: #a949a5;
+    border-color: #89578f;
+    color: #fff;
+}
+
+.btn-edit:hover {
+    background-color: #f17ba1;
+    border-color: #e5c1ef;
+    color: #fff;
+}
+
+.btn-hapus {
+    background-color: #714978;
+    border-color: #766c79;
+    color: #fff;
+}
+
+.btn-hapus:hover {
+    background-color: #8f1e38;
+    border-color: #8f1e38;
+    color: #fff;
 }

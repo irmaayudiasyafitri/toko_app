@@ -47,19 +47,19 @@ $cari = isset($_GET['cari']) ? mysqli_real_escape_string($conn, $_GET['cari']) :
 <div class="container py-4">
     <div class="d-flex justify-content-between align-items-center mb-4 no-print">
         <div>
-            <h3 class="m-0 brand-title">Toko Ayudia</h3>
-            <div class="brand-subtitle">Sistem Manajemen Produk & Kategori</div>
+            <h3 class=" m-0 judul-toko">Toko Ayudia</h3>
+            <div class="subjudul-toko">Sistem Manajemen Produk & Kategori</div>
         </div>
         <div>
-            <a href="index.php" class="btn btn-primary">Produk</a>
-            <a href="kategori.php" class="btn btn-outline-primary">Kategori</a>
+            <a href="index.php" class="btn btn-toko">Produk</a>
+            <a href="kategori.php" class="btn-toko-outline">Kategori</a>
         </div>
     </div>
 
     <div class="row g-4">
         <div class="col-md-4">
             <div class="card shadow-sm">
-                <div class="card-header bg-primary text-white">Form Produk</div>
+                <div class="card-header text-white">Form Produk</div>
                 <div class="card-body">
                     <form method="POST">
                         <input type="hidden" name="id_produk" value="<?= htmlspecialchars($edit['id_produk']) ?>">
@@ -112,7 +112,7 @@ $cari = isset($_GET['cari']) ? mysqli_real_escape_string($conn, $_GET['cari']) :
 
         <div class="col-md-8">
             <div class="card shadow-sm">
-                <div class="card-header bg-primary text-white">Katalog Produk Toko</div>
+                <div class="card-header ">Katalog Produk Toko</div>
                 <div class="card-body">
                     <form method="GET" class="row g-2 mb-3">
                         <div class="col-md-5">
